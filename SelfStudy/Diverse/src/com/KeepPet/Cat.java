@@ -1,4 +1,4 @@
-package com.all;
+package com.KeepPet;
 
 public class Cat extends Animal{
     public Cat(){

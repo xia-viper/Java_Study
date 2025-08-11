@@ -1,4 +1,6 @@
 package com.inter.player;
 
-public interface sayEnglish {
+public interface SayEnglish {
+
+    void speakEnglish();
 }

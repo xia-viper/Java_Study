@@ -1,4 +1,13 @@
 package com.inter.player;
 
-public class Player {
+public abstract class Player extends Person {
+    public Player() {
+        super();
+    }
+
+    public Player(String name, int age) {
+        super(name, age);
+    }
+
+    public abstract void study();
 }

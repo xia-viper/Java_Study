@@ -1,4 +1,13 @@
 package com.example.abs;
 
-public class Student {
+public class Student extends Person{
+    public Student() {
+    }
+    public Student(String name, int age) {
+        super(name, age);
+    }
+    @Override
+    public void work() {
+        System.out.println("work");
+    }
 }

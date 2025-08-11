@@ -1,4 +1,7 @@
 package com.example.inter;
 
-public class Inter {
+public interface Inter {
+    int a = 10;
+
+   public abstract void method();
 }

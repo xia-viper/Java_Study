@@ -1,4 +1,12 @@
 package com.inter.player;
 
-public class Coach {
+public abstract class Coach extends Person{
+    public Coach() {
+        super();
+    }
+    public Coach(String name, Integer age) {
+        super(name, age);
+    }
+
+    public abstract void teach();
 }

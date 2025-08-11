@@ -1,4 +1,4 @@
-package com.example.extend;
+package com.animal.extend;
 
 public class Dogs extends Animals {
     public void lookHome(){
