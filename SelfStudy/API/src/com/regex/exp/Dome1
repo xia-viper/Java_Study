@@ -1,6 +1,6 @@
 package com.regex.exp;
 
-public class Dome1 {
+public class regexDome1 {
     public static void main(String[] args) {
         String qq = "860880496";
         System.out.println(checkQQ(qq));
