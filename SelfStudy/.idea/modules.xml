@@ -6,6 +6,7 @@
       <module fileurl="file://$PROJECT_DIR$/Abstract/Abstract.iml" filepath="$PROJECT_DIR$/Abstract/Abstract.iml" />
       <module fileurl="file://$PROJECT_DIR$/Algorithm/Algorithm.iml" filepath="$PROJECT_DIR$/Algorithm/Algorithm.iml" />
       <module fileurl="file://$PROJECT_DIR$/Array/Array.iml" filepath="$PROJECT_DIR$/Array/Array.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Collection/Collection.iml" filepath="$PROJECT_DIR$/Collection/Collection.iml" />
       <module fileurl="file://$PROJECT_DIR$/Cycle/Cycle.iml" filepath="$PROJECT_DIR$/Cycle/Cycle.iml" />
       <module fileurl="file://$PROJECT_DIR$/Diverse/Diverse.iml" filepath="$PROJECT_DIR$/Diverse/Diverse.iml" />
       <module fileurl="file://$PROJECT_DIR$/Extends/Extends.iml" filepath="$PROJECT_DIR$/Extends/Extends.iml" />
